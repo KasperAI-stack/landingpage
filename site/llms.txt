@@ -4,19 +4,24 @@
 
 ## Om Hey Otto
 
-- [Forside: Hey Otto, AI-agenter til jeres marketingteam](https://heyotto.dk/): Overblik over tilbuddet: tre typer agenter, hvordan en opgave går fra besked til godkendelse, og forløbet i fire trin (afklaring, prototype, færdiggørelse, drift). Indeholder også om Kasper Schrøder Asmussen, værktøjerne bag, ofte stillede spørgsmål og booking af et møde på 30 minutter.
+- [Forside: Hey Otto, AI-agenter til jeres marketingteam](https://heyotto.dk/): Overblik over tilbuddet: hvordan en opgave går fra besked til godkendelse, og forløbet i fire trin (afklaring, prototype, færdiggørelse, drift). Indeholder også om Kasper Schrøder Asmussen, værktøjerne bag, ofte stillede spørgsmål og booking af et møde på 30 minutter.
 
 ## Guides om AI i marketing
 
-- [Kom i gang med AI i virksomheden: hvor starter man?](https://heyotto.dk/blog/kom-i-gang-med-ai-i-virksomheden): Seks trin til at starte med 1 til 3 konkrete opgaver, en kort AI-politik og ét betalt værktøj til en lille gruppe, plus priser og typiske fejl.
+- [Kom i gang med AI i virksomheden: hvor starter man?](https://heyotto.dk/blog/kom-i-gang-med-ai-i-virksomheden): Seks trin til at starte med 1 til 3 konkrete opgaver, en kort AI-politik og ét betalt værktøj til en lille gruppe, plus typiske fejl.
 - [Hvad er AI-agenter? En guide til mindre virksomheder](https://heyotto.dk/blog/hvad-er-ai-agenter): Forklarer, hvad en AI-agent er, forskellen på chatbot og agent, og hvordan man starter i det små.
-- [ChatGPT vs Claude vs Gemini: hvilken AI til marketing?](https://heyotto.dk/blog/chatgpt-claude-gemini): Sammenligner priser, funktioner, integrationer, data og EU-forhold for de tre værktøjer, med en anbefaling.
+- [ChatGPT vs Claude vs Gemini: hvilken AI til marketing?](https://heyotto.dk/blog/chatgpt-claude-gemini): Sammenligner funktioner, integrationer, data og EU-forhold for de tre værktøjer, med en anbefaling.
 - [AI-prompts til marketing: opskrift og 16 danske prompts](https://heyotto.dk/blog/ai-prompts-marketing): Opskrift på en god prompt (rolle, opgave, kontekst, målgruppe, format, tone) og 16 danske prompts til at kopiere.
 - [AI-tekster er ikke fy: sådan rammer I jeres tone of voice](https://heyotto.dk/blog/ai-tekster-tone-of-voice): Sådan bygger man en tone of voice-guide, som ChatGPT, Claude og Gemini kan skrive efter, så teksten ikke bliver generisk.
 - [Hvor meget tid sparer AI i marketing? Det viser studierne](https://heyotto.dk/blog/tidsbesparelse-ai-marketing): Gennemgang af, hvad forskning har målt (fra få procent til 40 procent efter opgave), hvor marketing sparer mest, og hvordan man selv måler det.
 - [Blog: oversigt](https://heyotto.dk/blog/): Alle indlæg fra Hey Otto om, hvordan mindre og mellemstore virksomheder får AI til at løse konkrete marketingopgaver. Emner: kom i gang med AI, tekst og indhold, AI-værktøjer, automatisering.
 
+## Kontakt
+
+- Kasper Schrøder Asmussen: kasper@heyotto.dk. Man kan også booke et møde på 30 minutter på https://heyotto.dk/#book
+
 ## Optional
 
+- [Blog: RSS-feed](https://heyotto.dk/blog/feed.xml): Nye indlæg fra Hey Otto som RSS.
 - [Privatlivspolitik](https://heyotto.dk/privatlivspolitik): Hvordan Hey Otto behandler oplysninger fra henvendelser og besøg på heyotto.dk.
 - [Vilkår for brug](https://heyotto.dk/vilkaar): Vilkår for brug af heyotto.dk og de løsninger, Hey Otto bygger og driver.
