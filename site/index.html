@@ -69,17 +69,67 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Hey Otto",
-    "url": "https://heyotto.dk/",
-    "logo": "https://heyotto.dk/assets/favicon.svg",
-    "image": "https://heyotto.dk/assets/deling.png",
-    "description": "Hey Otto er et hold af AI-agenter, der løser marketingopgaver for marketingteams i mindre og mellemstore virksomheder, koblet på deres egne konti og deres eget brand.",
-    "email": "kasper@heyotto.dk",
-    "telephone": "+45 22 46 38 40",
-    "areaServed": "DK",
-    "founder": { "@type": "Person", "name": "Kasper Schrøder Asmussen", "sameAs": "https://www.linkedin.com/in/kasperasmussen/" },
-    "sameAs": ["https://www.linkedin.com/in/kasperasmussen/"]
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://heyotto.dk/#organisation",
+        "name": "Hey Otto",
+        "url": "https://heyotto.dk/",
+        "logo": { "@type": "ImageObject", "url": "https://heyotto.dk/assets/logo.svg", "width": 399, "height": 101 },
+        "image": "https://heyotto.dk/assets/deling.png",
+        "description": "Hey Otto er et hold af AI-agenter, der løser marketingopgaver for marketingteams i mindre og mellemstore virksomheder, koblet på deres egne konti og deres eget brand.",
+        "email": "kasper@heyotto.dk",
+        "telephone": "+45 22 46 38 40",
+        "areaServed": "DK",
+        "founder": { "@id": "https://heyotto.dk/#kasper" },
+        "sameAs": ["https://www.linkedin.com/in/kasperasmussen/"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://heyotto.dk/#website",
+        "url": "https://heyotto.dk/",
+        "name": "Hey Otto",
+        "inLanguage": "da-DK",
+        "publisher": { "@id": "https://heyotto.dk/#organisation" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://heyotto.dk/#webside",
+        "url": "https://heyotto.dk/",
+        "name": "Hey Otto | AI-agenter til jeres marketingteam",
+        "inLanguage": "da-DK",
+        "isPartOf": { "@id": "https://heyotto.dk/#website" },
+        "about": { "@id": "https://heyotto.dk/#organisation" },
+        "primaryImageOfPage": "https://heyotto.dk/assets/deling.png"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://heyotto.dk/#kasper",
+        "name": "Kasper Schrøder Asmussen",
+        "description": "Jeg hedder Kasper Schrøder Asmussen, har en kandidat i Marketing & Brand Management og har bygget AI-drevne marketingsystemer i både B2B og B2C. Jeg byggede Hey Otto, så marketingfolk kan give opgaven fra sig og bruge tiden på det, der kræver et menneske.",
+        "image": "https://heyotto.dk/assets/kasper.jpg",
+        "email": "kasper@heyotto.dk",
+        "url": "https://www.linkedin.com/in/kasperasmussen/",
+        "sameAs": ["https://www.linkedin.com/in/kasperasmussen/"],
+        "worksFor": { "@id": "https://heyotto.dk/#organisation" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://heyotto.dk/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Vi bruger allerede ChatGPT eller Claude. Hvorfor skulle vi skifte?",
+            "acceptedAnswer": { "@type": "Answer", "text": "I behøver ikke at opgive noget. Prototypen kører ved siden af det, I bruger i dag, så I kan sammenligne på en rigtig opgave." } },
+          { "@type": "Question", "name": "Tør vi lade en AI lave noget i vores navn?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Intet bliver udgivet, før en af jer har godkendt det." } },
+          { "@type": "Question", "name": "Hvor meget tid skal vi selv bruge på at komme i gang?",
+            "acceptedAnswer": { "@type": "Answer", "text": "I bruger 30 minutter på det første møde og lidt tid på prototypen. Jeg sætter resten op." } },
+          { "@type": "Question", "name": "Bliver vi låst fast?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Nej. Alt ligger på jeres egne konti, og driften kan opsiges fra måned til måned." } },
+          { "@type": "Question", "name": "Kan I lære vores team at bruge AI generelt?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Ja. Jeg holder workshops for teams og giver individuel oplæring." } }
+        ]
+      }
+    ]
   }
   </script>
   <link rel="icon" href="/assets/otto-hoved.png" type="image/png">
