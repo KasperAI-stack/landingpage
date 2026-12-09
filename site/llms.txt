@@ -1,4 +1,4 @@
-# HeyOtto
+# Hey Otto
 
 > Hey Otto bygger AI-agenter til marketingteams i mindre og mellemstore danske virksomheder. Agenterne løser konkrete marketingopgaver (analyse og rapportering, landingpages og leadforms, indhold i virksomhedens egen tone), og intet bliver udgivet, før et menneske har godkendt det. Værktøjerne oprettes på kundens egne konti, så kunden ejer det hele. Hey Otto drives af Kasper Schrøder Asmussen. Sproget er dansk.
 
